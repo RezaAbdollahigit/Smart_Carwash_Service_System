@@ -4,10 +4,10 @@ This project is a complete service system to connect customers with local carwas
 
 ## 👥 Authors
 
+* Reza Abdollahi
 * Mohammadsadegh Bayati
 * Hamidreza Khodabandehlou
 * Saman Esmaeili
-* Reza Abdollahi
 
 ## Project Repository
 
@@ -105,8 +105,7 @@ pip freeze > requirements.txt
 
 Then, commit the updated `requirements.txt` file to git.
 
-```
-```
+
 
 
 
